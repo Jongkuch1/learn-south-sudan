@@ -1068,7 +1068,7 @@ type(scope): description
 
 ### License Information
 **License Type**: MIT License  
-**Copyright**: © 2024 Jongkuch Isaac Chol Anyar  
+**Copyright**: © 2024 Jongkuch Isaac Chol Anyar
 
 ### License Terms
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
@@ -1085,7 +1085,6 @@ This project uses several open-source libraries and frameworks. See [THIRD_PARTY
 ## 📞 Contact Information
 
 **Developer**: Jongkuch Isaac Chol Anyar  
-**Email**: name@example.com  
 **Phone**: +211 929 660 006  
 **GitHub**: [@Jongkuch1](https://github.com/Jongkuch1)  
 **LinkedIn**: [Jongkuch Isaac](https://linkedin.com/in/jongkuch-isaac)
